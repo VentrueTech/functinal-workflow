@@ -1,0 +1,32 @@
+{
+  "name": "@ventrue/functinal-workflow",
+  "version": "1.0.0",
+  "description": "A node package to manage workflows based on functions",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VentrueTech/functinal-workflow.git"
+  },
+  "keywords": [
+    "functional",
+    "workflow"
+  ],
+  "author": "danilo-drs",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/VentrueTech/functinal-workflow/issues"
+  },
+  "homepage": "https://github.com/VentrueTech/functinal-workflow#readme",
+  "dependencies": {
+    "@ventrue/recursive-require": "^1.0.0",
+    "jsonpath-plus": "^10.3.0"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
